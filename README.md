@@ -5,7 +5,7 @@
 
 <p><strong>Iron Man Mark 85 suit for GTA VI 1.0.2.1</strong></p>
 
-![Current version](https://img.shields.io/badge/current%20version-0.24.0-ec4899?style=flat-square)
+![Current version](https://img.shields.io/badge/current%20version-0.1.0-ec4899?style=flat-square)
 ![Downloads](https://img.shields.io/github/downloads/ApolloVulpez/VIronMan/total?label=downloads&color=brightgreen)
 [![License](https://img.shields.io/badge/license-all%20rights%20reserved-ef4444?style=flat-square)](#license)
 [![Game version](https://img.shields.io/badge/xbox-1.0.2.1-f59e0b?style=flat-square)](#compatibility)
@@ -81,17 +81,17 @@ If the game or another mod uses the same key, change it in the ini. Menyoo also 
 
 VIronMan is a VISE plugin. **Install VISE for your runner first.** This repo does not include the VISE runtime.
 
-1. Download the latest release zip from [Releases](https://github.com/ApolloVulpez/VIronMan/releases/latest). The zip holds `plugins\VIronMan.asi`, `plugins\VIronMan_suit.bin` and `plugins\VIronMan.ttpf`.
-2. Put all three files in the VISE `plugins` folder next to your runner `.exe` (for example, `CNF-Larp\bin\plugins\`). They have to stay together.
+1. Download the latest release zip from [Releases](https://github.com/ApolloVulpez/VIronMan/releases/latest). The zip holds `plugins\VIronMan.asi` and `plugins\VIronMan.ini`.
+2. Put both files in the VISE `plugins` folder next to your runner `.exe` (for example, `CNF-Larp\bin\plugins\`).
 3. Launch the game. VISE's `vise.log` should list `VIronMan.asi` under loaded plugins.
-4. The mod writes `VIronMan.ini` into the same folder on the first start.
+4. On the first start the mod puts `VIronMan.ttpf` next to itself. That is the icon of the arc reactor. Leave it there.
 5. In the game, open the weapon wheel, go to the slot with the binoculars and pick the arc reactor. Then press **N** or **L3 + R3**.
 
 ### Updating
 
 1. Close the game.
 2. Download the new release zip from [Releases](https://github.com/ApolloVulpez/VIronMan/releases/latest).
-3. Replace all three files in `plugins\`.
+3. Replace `plugins\VIronMan.asi` with the new build.
 4. Keep your `VIronMan.ini`. New settings use their defaults until you add them.
 5. Launch the game.
 
