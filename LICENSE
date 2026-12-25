@@ -1,0 +1,35 @@
+VIronMan License
+
+Copyright (c) 2026 ApolloVulpez. All rights reserved.
+
+VIronMan is closed-source software. The source code, build scripts
+and binaries (the "Software") are the property of ApolloVulpez.
+
+The documentation in this repo (README and issue templates) may be read
+and linked to. It is not part of the "Software".
+
+You may download the official release packages from
+https://github.com/ApolloVulpez/VIronMan/releases and use them for
+personal, non-commercial use.
+
+Without written permission from ApolloVulpez, you may not:
+- Copy, publish, share or redistribute the Software or parts of it.
+- Modify or create derivative works from the Software.
+- Sell, rent, sublicense or include the Software in a paid product.
+- Publish modified or repackaged versions of the Software.
+
+Third-party components keep their own licenses and belong to their owners.
+This includes the 3D model of the suit and some of the sound effects. VISE
+(https://github.com/letilav0/VISE) is MIT licensed and is not part of the
+VIronMan release files.
+
+VIronMan is an unofficial fan project. It is not affiliated with or endorsed
+by Marvel, Disney, Rockstar Games or Take-Two Interactive. Iron Man and all
+related names belong to their owners.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE
+USE OR OTHER DEALINGS IN THE SOFTWARE.

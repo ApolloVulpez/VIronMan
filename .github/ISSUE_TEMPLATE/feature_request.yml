@@ -1,0 +1,74 @@
+name: Feature request
+description: Suggest a new suit feature, setting, or improvement for VIronMan.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check the README and existing requests first. Keep the request about VIronMan. VISE, emulator, and game requests belong in their own trackers.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Feature summary
+      description: What do you want to add or change?
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What problem does this solve? What is missing today?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: How should it work in game? Which controls or settings should it use?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      description: Which part of the mod does this touch?
+      options:
+        - Suit and arc reactor
+        - Flight
+        - Supersonic and overdrive
+        - Weapons
+        - Armor
+        - Helmet display
+        - Scanner
+        - Sound
+        - Controls
+        - Configuration
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives
+      description: Other ways to solve the problem, or why this is the best way.
+    validations:
+      required: false
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Add screenshots, links, or examples if they help.
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I read the README and this is not already requested.
+          required: true
+        - label: This works with GTA VI 1.0.2.1 and CNF-Larp.
+          required: true
+        - label: This is a VIronMan feature, not a VISE, emulator, or game bug.
+          required: true
