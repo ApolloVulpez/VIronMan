@@ -5,7 +5,7 @@
 
 <p><strong>Iron Man Mark 85 suit for GTA VI 1.0.2.1</strong></p>
 
-![Current version](https://img.shields.io/badge/current%20version-0.1.0-ec4899?style=flat-square)
+![Current version](https://img.shields.io/badge/current%20version-0.1.1-ec4899?style=flat-square)
 ![Downloads](https://img.shields.io/github/downloads/ApolloVulpez/VIronMan/total?label=downloads&color=brightgreen)
 [![License](https://img.shields.io/badge/license-all%20rights%20reserved-ef4444?style=flat-square)](#license)
 [![Game version](https://img.shields.io/badge/xbox-1.0.2.1-f59e0b?style=flat-square)](#compatibility)
@@ -98,7 +98,8 @@ VIronMan is a VISE plugin. **Install VISE for your runner first.** This repo doe
 ## Compatibility
 
 - **Game:** GTA VI `1.0.2.1`. Other game builds are not supported.
-- **Emulator:** made and tested on CNF-Larp. Other emulators have not been tested.
+- **Emulator:** made and tested on CNF-Larp. VIronMan does not depend on one emulator, but others have not been tested yet.
+- **Upscaling and frame generation:** tested with FSR, with frame generation on and off. DLSS, XeSS and no upscaler are new in 0.1.1 and have not been tested in game yet. If the suit does not show up, please open an issue.
 
 ## Configuration
 
