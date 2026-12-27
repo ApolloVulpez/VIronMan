@@ -5,7 +5,7 @@
 
 <p><strong>Iron Man Mark 85 suit for GTA VI 1.0.2.1</strong></p>
 
-![Current version](https://img.shields.io/badge/current%20version-0.1.1-ec4899?style=flat-square)
+![Current version](https://img.shields.io/badge/current%20version-0.2.0-ec4899?style=flat-square)
 ![Downloads](https://img.shields.io/github/downloads/ApolloVulpez/VIronMan/total?label=downloads&color=brightgreen)
 [![License](https://img.shields.io/badge/license-all%20rights%20reserved-ef4444?style=flat-square)](#license)
 [![Game version](https://img.shields.io/badge/xbox-1.0.2.1-f59e0b?style=flat-square)](#compatibility)
@@ -23,19 +23,19 @@
 
 ---
 
-**VIronMan** is a VISE plugin for **GTA VI 1.0.2.1**. It gives Jason an arc reactor and a full Mark 85 suit that forms around him. The suit flies, breaks the sound barrier, carries its own weapons and has a working helmet display.
+**VIronMan** is a VISE plugin for **GTA VI 1.0.2.1**. It gives Jason and Lucia an arc reactor and a full Mark 85 suit that forms around them. The suit flies, breaks the sound barrier, carries its own weapons and has a working helmet display.
 
 
 ## Features
 
-- **Arc reactor.** The reactor is a real item in the game's weapon wheel, in the slot with the binoculars and the fishing rod. Equip it to put it on Jason's chest.
-- **Nanotech suit.** Jason taps the reactor and the suit spreads out of it over his whole body, helmet last. It goes back in the same way.
+- **Arc reactor.** The reactor is a real item in the game's weapon wheel, in the slot with the binoculars and the fishing rod. Equip it to put it on your chest.
+- **Nanotech suit.** Tap the reactor and the suit spreads out of it over the whole body, helmet last. It goes back in the same way. Jason and Lucia each have a suit formed to their own height and proportions.
 - **Flight.** Double tap jump to take off. Hover, strafe, climb and dive with the camera, then hold boost to fly.
-- **Overdrive and supersonic.** Double tap boost for twice the speed. Tap it again and one big thruster forms around the boots and pushes him past the speed of sound.
-- **Dodge.** Double tap left or right in flight. One palm fires and throws Jason to the side in a roll.
+- **Overdrive and supersonic.** Double tap boost for twice the speed. Tap it again and one big thruster forms around the boots and pushes you past the speed of sound.
+- **Dodge.** Double tap left or right in flight. One palm fires and throws you to the side in a roll.
 - **Airbrakes.** Let go of everything at speed and flaps fold out of the back, forearms and calves while the thrusters fire forward. Fast landings use them too.
 - **Weapons.** The suit has its own weapon wheel with repulsors, a chest repulsor, guided darts, rockets and a cutting laser. The launchers fold out of the suit. Darts can be lethal or non-lethal.
-- **Armor.** Bullets, explosions, falls and cars do not hurt Jason in the suit. Bullets spark off the metal and lower the integrity of the part they hit. A part that is badly damaged starts to break up until the suit repairs itself.
+- **Armor.** Bullets, explosions, falls and cars do not hurt you in the suit. Bullets spark off the metal and lower the integrity of the part they hit. A part that is badly damaged starts to break up until the suit repairs itself.
 - **Helmet display.** Speed, altitude, integrity, thrust and weapons, drawn inside the game. It only shows while the helmet is on.
 - **Scanner.** Marks people, cars and valuables in the world. Car cards show the make, model and sell value. Hostiles are always marked.
 - **Sound.** Footsteps, servos, thrusters and weapons, with the game's own echo in tunnels and buildings.
@@ -99,7 +99,7 @@ VIronMan is a VISE plugin. **Install VISE for your runner first.** This repo doe
 
 - **Game:** GTA VI `1.0.2.1`. Other game builds are not supported.
 - **Emulator:** made and tested on CNF-Larp. VIronMan does not depend on one emulator, but others have not been tested yet.
-- **Upscaling and frame generation:** tested with FSR, with frame generation on and off. DLSS, XeSS and no upscaler are new in 0.1.1 and have not been tested in game yet. If the suit does not show up, please open an issue.
+- **Upscaling and frame generation:** tested with FSR, with frame generation on and off. DLSS, XeSS and no upscaler have been supported since 0.1.1 but have not been tested in game yet. If the suit does not show up, please open an issue.
 
 ## Configuration
 
@@ -175,7 +175,7 @@ Use `A`, `B`, `X`, `Y`, `LB`, `RB`, `LT`, `RT`, `L3`, `R3`, `View`, `Menu`, `DPa
 | `SupersonicMach` | `1.25` | How many times the speed of sound supersonic goes |
 | `Acceleration` | `1` | How hard he speeds up. 2 is twice as strong |
 | `DragAmount` | `1` | How hard he slows down. 2 is twice as strong |
-| `Invincible` | `true` | Jason takes no damage in the suit |
+| `Invincible` | `true` | You take no damage in the suit |
 
 ### HUD
 
