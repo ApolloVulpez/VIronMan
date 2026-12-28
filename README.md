@@ -3,7 +3,7 @@
 
 <h1>VIronMan</h1>
 
-<p><strong>Iron Man Mark 85 suit for GTA VI 1.0.2.1</strong></p>
+<p><strong>Iron Man mod for GTA VI 1.0.2.1</strong></p>
 
 ![Current version](https://img.shields.io/badge/current%20version-0.3.0-ec4899?style=flat-square)
 ![Downloads](https://img.shields.io/github/downloads/ApolloVulpez/VIronMan/total?label=downloads&color=brightgreen)
