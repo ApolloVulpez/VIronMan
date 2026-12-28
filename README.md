@@ -26,6 +26,15 @@
 **VIronMan** is a VISE plugin for **GTA VI 1.0.2.1**. It gives Jason and Lucia an arc reactor and a full Mark 85 suit that forms around them. The suit flies, breaks the sound barrier, carries its own weapons and has a working helmet display.
 
 
+## Road Map
+
+- **Helmet Removal.** Being able to remove the helmet/faceplate on a keybind.
+- **More suits.** Such as the Rescue Mk1 suit for Lucia, and the Mk2 classic. Etc and so forth.
+- **AI Voice systems.** Voicelines from both Jarvis and F.R.I.D.A.Y depending on the worn suit. Newer suits get F.R.I.D.A.Y whilst classic suits get Jarvis
+- **Suit based weapon systems.** Depending on the worn suit, weapons will be different. Such as suits more akin to hand to hand combat, and jackhammers etc.
+- **Power System.** A more realistic arc reactor system that slowly drains over time till it needs to be recharged by taking the suit off for a bit.
+- **Enemy armour. Hammer Droids** Eventually, when you get a wanted level above 4 stars, the police will withdraw and instead, Hammer droids will be sent after you to neutralise you. They can fly and keep up with you in terms of fire power.
+
 ## Features
 
 - **Arc reactor.** The reactor is a real item in the game's weapon wheel, in the slot with the binoculars and the fishing rod. Equip it to put it on your chest.
