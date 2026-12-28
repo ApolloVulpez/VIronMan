@@ -5,11 +5,11 @@
 
 <p><strong>Iron Man Mark 85 suit for GTA VI 1.0.2.1</strong></p>
 
-![Current version](https://img.shields.io/badge/current%20version-0.2.2-ec4899?style=flat-square)
+![Current version](https://img.shields.io/badge/current%20version-0.2.3-ec4899?style=flat-square)
 ![Downloads](https://img.shields.io/github/downloads/ApolloVulpez/VIronMan/total?label=downloads&color=brightgreen)
 [![License](https://img.shields.io/badge/license-all%20rights%20reserved-ef4444?style=flat-square)](#license)
 [![Game version](https://img.shields.io/badge/xbox-1.0.2.1-f59e0b?style=flat-square)](#compatibility)
-[![Emulators](https://img.shields.io/badge/emulators-CNF--Larp-6366f1?style=flat-square)](#compatibility)
+[![Emulators](https://img.shields.io/badge/emulators-CNF--Larp%20%7C%20LMB-6366f1?style=flat-square)](#compatibility)
 
 [Features](#features) &nbsp;&middot;&nbsp;
 [Controls](#controls) &nbsp;&middot;&nbsp;
@@ -82,7 +82,7 @@ If the game or another mod uses the same key, change it in the ini. Menyoo also 
 VIronMan is a VISE plugin. **Install VISE for your runner first.** This repo does not include the VISE runtime.
 
 1. Download the latest release zip from [Releases](https://github.com/ApolloVulpez/VIronMan/releases/latest). The zip holds `plugins\VIronMan.asi` and `plugins\VIronMan.ini`.
-2. Put both files in the VISE `plugins` folder next to your runner `.exe` (for example, `CNF-Larp\bin\plugins\`).
+2. Put both files in the VISE `plugins` folder next to your runner `.exe` (for example, `CNF-Larp\bin\plugins\`). On LarpMoreBetter that is `larp-more-better\plugins\`, next to `larp.exe`, not `bin\plugins\`. VISE has to be next to `larp.exe` as well.
 3. Launch the game. VISE's `vise.log` should list `VIronMan.asi` under loaded plugins.
 4. On the first start the mod puts `VIronMan.ttpf` next to itself. That is the icon of the arc reactor. Leave it there.
 5. In the game, open the weapon wheel, go to the slot with the binoculars and pick the arc reactor. Then press **N** or **L3 + R3**.
@@ -98,7 +98,7 @@ VIronMan is a VISE plugin. **Install VISE for your runner first.** This repo doe
 ## Compatibility
 
 - **Game:** GTA VI `1.0.2.1`. Other game builds are not supported.
-- **Emulator:** made and tested on CNF-Larp. VIronMan does not depend on one emulator, but others have not been tested yet.
+- **Emulator:** made and tested on CNF-Larp and LarpMoreBetter 0.9.1. VIronMan does not depend on one emulator, but others have not been tested yet.
 - **Upscaling and frame generation:** tested with FSR, with frame generation on and off. DLSS, XeSS and no upscaler have been supported since 0.1.1 but have not been tested in game yet. If the suit does not show up, please open an issue.
 
 ## Configuration
