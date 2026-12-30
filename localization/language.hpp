@@ -16,6 +16,13 @@ constexpr bool sameAscii(std::string_view a, std::string_view b) noexcept {
     return true;
 }
 
+// Resolve only auto mode. Explicit pack names still belong to the host.
+// The returned view borrows the configuration string for explicit names.
+constexpr std::string_view resolvePack(std::string_view configured, bool chinese) noexcept {
+    if (!configured.empty() && !sameAscii(configured, "auto")) return configured;
+    return chinese ? "zh-CN" : "en";
+}
+
 constexpr Language fromLocale(std::string_view tag) noexcept {
     if (tag.empty() || sameAscii(tag, "auto") || sameAscii(tag, "system")) return Language::unknown;
     const auto primary = tag.substr(0, tag.find_first_of("-_"));

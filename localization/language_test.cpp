@@ -1,5 +1,4 @@
 #include "vise_language.hpp"
-#include "catalog.hpp"
 #include <cstring>
 
 using namespace viron::i18n;
@@ -8,6 +7,11 @@ static_assert(fromLocale("ZH_hans_CN") == Language::chinese);
 static_assert(fromLocale("en-GB") == Language::english);
 static_assert(fromLocale("zhong") == Language::other);
 static_assert(fromLocale("auto") == Language::unknown);
+static_assert(resolvePack("AUTO", true) == "zh-CN");
+static_assert(resolvePack("", false) == "en");
+static_assert(resolvePack("zh-CN", false) == "zh-CN");
+static_assert(resolvePack("en", true) == "en");
+static_assert(resolvePack("de", true) == "de");
 static_assert(fromSettings("設定") == Language::unknown);
 static_assert([] {
     Selection japanese(fromLocale("ja-JP"));
@@ -74,6 +78,5 @@ int main() {
     if (!language.poll(host, 1, sample) || !language.chinese()) return 8;
     game = {123, "Paramètres"};
     if (!language.poll(host, 1, sample) || language.chinese()) return 9;
-    const char original[] = "Original";
-    if (lookup(language.chinese(), "item.reactor", original) != original) return 10;
+    if (resolvePack("auto", language.chinese()) != "en") return 10;
 }
