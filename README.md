@@ -34,6 +34,7 @@
 - **Power System.** A more realistic arc reactor system that slowly drains over time till it needs to be recharged by taking the suit off for a bit.
 - **Enemy armour. Hammer Droids** Eventually, when you get a wanted level above 4 stars, the police will withdraw and instead, Hammer droids will be sent after you to neutralise you. They can fly and keep up with you in terms of fire power.
 - **Partner suit up** Ability to call your partner to join you, and they'll have they're on suit with access to its abilities and flight
+- **Suit Radio** Access the games radio from within the suit.
 
 ## Features
 
