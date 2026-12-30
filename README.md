@@ -5,11 +5,11 @@
 
 <p><strong>Iron Man mod for GTA VI 1.0.2.1</strong></p>
 
-![Current version](https://img.shields.io/badge/current%20version-0.3.0-ec4899?style=flat-square)
+![Current version](https://img.shields.io/badge/current%20version-0.3.1-ec4899?style=flat-square)
 ![Downloads](https://img.shields.io/github/downloads/ApolloVulpez/VIronMan/total?label=downloads&color=brightgreen)
 [![License](https://img.shields.io/badge/license-all%20rights%20reserved-ef4444?style=flat-square)](#license)
 [![Game version](https://img.shields.io/badge/xbox-1.0.2.1-f59e0b?style=flat-square)](#compatibility)
-[![Emulators](https://img.shields.io/badge/emulators-CNF--Larp%20%7C%20LMB%20%7C%20Darner-6366f1?style=flat-square)](#compatibility)
+[![Emulators](https://img.shields.io/badge/emulators-CNF--Larp%20%7C%20LMB%20%7C%20Darner%20%7C%20Tequila-6366f1?style=flat-square)](#compatibility)
 
 [Features](#features) &nbsp;&middot;&nbsp;
 [Controls](#controls) &nbsp;&middot;&nbsp;
@@ -28,7 +28,6 @@
 
 ## Road Map
 
-- **Helmet Removal.** Being able to remove the helmet/faceplate on a keybind.
 - **More suits.** Such as the Rescue Mk1 suit for Lucia, and the Mk2 classic. Etc and so forth.
 - **AI Voice systems.** Voicelines from both Jarvis and F.R.I.D.A.Y depending on the worn suit. Newer suits get F.R.I.D.A.Y whilst classic suits get Jarvis
 - **Suit based weapon systems.** Depending on the worn suit, weapons will be different. Such as suits more akin to hand to hand combat, and jackhammers etc.
@@ -48,6 +47,7 @@
 - **Power punches.** With no suit weapon out, your punches and kicks throw people, shove cars away and send props flying.
 - **Armor.** Bullets, explosions, falls and cars do not hurt you in the suit. Bullets spark off the metal and lower the integrity of the part they hit. A part that is badly damaged starts to break up until the suit repairs itself.
 - **Helmet display.** Speed, altitude, integrity, thrust and weapons, drawn inside the game. It only shows while the helmet is on.
+- **Removable helmet.** One key takes off the faceplate, then the helmet, then closes it all again. Flight and weapons still work while it is open.
 - **Scanner.** Marks people, cars and valuables in the world. Car cards show the make, model and sell value. Hostiles are always marked.
 - **Vapor and water.** Vapor trails off the suit at speed and in hard turns. Fly low over water and it leaves spray, a wake and ripples.
 - **Sound.** Footsteps, servos, thrusters and weapons, with the game's own echo in tunnels and buildings.
@@ -59,6 +59,7 @@
 | :--- | :--- | :--- |
 | Put the arc reactor on or off | Pick it in the game's weapon wheel | Pick it in the game's weapon wheel |
 | Suit on / off | **N** | **L3 + R3** |
+| Faceplate off, then helmet off, then closed again | **U** | **RB + L3** |
 | Take off / stop flying | Double tap **Space** | Classic: double tap **X**. Modern: double tap **A** |
 | Flight on / off | **F8** | **LB + RB** |
 | Move | **W A S D** | **Left stick** |
@@ -111,7 +112,7 @@ VIronMan is a VISE plugin. **Install VISE for your runner first.** This repo doe
 ## Compatibility
 
 - **Game:** GTA VI `1.0.2.1`. Other game builds are not supported.
-- **Emulator:** made and tested on CNF-Larp, LarpMoreBetter 0.9.1 and Darner v2026.12.27.01. VIronMan does not depend on one emulator, but others have not been tested yet.
+- **Emulator:** made and tested on CNF-Larp, LarpMoreBetter 0.9.1 and Darner v2026.12.27.01. A player has it running on Tequila as well. VIronMan does not depend on one emulator, but others have not been tested yet.
 - **Upscaling and frame generation:** tested with FSR, with frame generation on and off. DLSS, XeSS and no upscaler have been supported since 0.1.1 but have not been tested in game yet. If the suit does not show up, please open an issue.
 
 ## Configuration
@@ -123,6 +124,7 @@ All settings are in `VIronMan.ini`, next to the plugin. Save the file and the ch
 | Setting | Default | Action |
 | :--- | :--- | :--- |
 | `ToggleSuit` | `N` | Suit on or off |
+| `ToggleHelmet` | `U` | Faceplate off, then the helmet, then closed again |
 | `ToggleFlight` | `F8` | Flight on or off |
 | `MoveForward` | `W` | Fly forward |
 | `MoveBack` | `S` | Fly back |
@@ -154,6 +156,7 @@ Use one letter or number, `F1` to `F24`, `LeftMouse`, `RightMouse`, `MiddleMouse
 | Setting | Default | Action |
 | :--- | :--- | :--- |
 | `ToggleSuit` | `L3+R3` | Suit on or off |
+| `ToggleHelmet` | `RB+L3` | Faceplate off, then the helmet, then closed again |
 | `ToggleFlight` | `LB+RB` | Flight on or off |
 | `MoveStick` | `LeftStick` | Stick to fly with |
 | `FlyUp` | `Auto` | Fly up, double tap to take off or stop flying |
