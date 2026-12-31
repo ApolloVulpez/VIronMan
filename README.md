@@ -23,6 +23,8 @@
 
 ---
 
+For help/Updates or support or just to talk. Join my **Fluxer** https://fluxer.gg/8smtJxEW
+
 **VIronMan** is a VISE plugin for **GTA VI 1.0.2.1**. It gives Jason and Lucia an arc reactor and a full Mark 85 suit that forms around them. The suit flies, breaks the sound barrier, carries its own weapons and has a working helmet display.
 
 
