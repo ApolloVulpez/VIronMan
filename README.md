@@ -5,7 +5,7 @@
 
 <p><strong>Iron Man mod for GTA VI 1.0.2.1</strong></p>
 
-![Current version](https://img.shields.io/badge/current%20version-0.3.1-ec4899?style=flat-square)
+![Current version](https://img.shields.io/badge/current%20version-0.3.2-ec4899?style=flat-square)
 ![Downloads](https://img.shields.io/github/downloads/ApolloVulpez/VIronMan/total?label=downloads&color=brightgreen)
 [![License](https://img.shields.io/badge/license-all%20rights%20reserved-ef4444?style=flat-square)](#license)
 [![Game version](https://img.shields.io/badge/xbox-1.0.2.1-f59e0b?style=flat-square)](#compatibility)
