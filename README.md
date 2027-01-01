@@ -37,6 +37,7 @@ For help/Updates or support or just to talk. Join my **Fluxer** https://fluxer.g
 - **Enemy armour. Hammer Droids** Eventually, when you get a wanted level above 4 stars, the police will withdraw and instead, Hammer droids will be sent after you to neutralise you. They can fly and keep up with you in terms of fire power.
 - **Partner suit up** Ability to call your partner to join you, and they'll have they're on suit with access to its abilities and flight
 - **Suit Radio** Access the games radio from within the suit.
+- **Avengers Tower** A fully fledged tower to store suits, mix and match and just use as a second house in the game.
 
 ## Features
 
